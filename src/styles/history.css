@@ -1,0 +1,130 @@
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.history-card {
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  transition: all 0.2s ease;
+}
+
+.history-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.ride-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.ride-date {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.ride-amount {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--dark);
+}
+
+.ride-route {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.route-indicator {
+  position: relative;
+  margin-right: 12px;
+  margin-top: 4px;
+}
+
+.route-indicator .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.route-indicator .dot.pickup {
+  background: var(--success);
+}
+
+.route-indicator .dot.destination {
+  background: var(--danger);
+  margin-top: 24px;
+}
+
+.route-indicator .line {
+  position: absolute;
+  left: 3px;
+  top: 10px;
+  width: 2px;
+  height: 24px;
+  background: var(--gray-200);
+  z-index: 1;
+}
+
+.route-details {
+  flex: 1;
+}
+
+.route-from {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.route-to {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.ride-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-label {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  margin-bottom: 2px;
+}
+
+.info-value {
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.ride-rating {
+  text-align: right;
+}
+
+.rating-stars {
+  color: var(--warning);
+  font-size: 1.1rem;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .ride-info {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

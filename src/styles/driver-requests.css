@@ -1,0 +1,133 @@
+.request-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.request-card {
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  border-left: 4px solid var(--gray-200);
+}
+
+.request-card.active {
+  border-left-color: var(--success);
+}
+
+.request-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.request-time {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  background: var(--gray-100);
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+
+.request-route {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.route-indicator {
+  position: relative;
+  margin-right: 12px;
+  margin-top: 4px;
+}
+
+.route-indicator .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.route-indicator .dot.pickup {
+  background: var(--success);
+}
+
+.route-indicator .dot.destination {
+  background: var(--danger);
+  margin-top: 24px;
+}
+
+.route-indicator .line {
+  position: absolute;
+  left: 3px;
+  top: 10px;
+  width: 2px;
+  height: 24px;
+  background: var(--gray-200);
+  z-index: 1;
+}
+
+.route-details {
+  flex: 1;
+}
+
+.route-from, .route-to {
+  margin-bottom: 8px;
+}
+
+.route-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  margin-top: 4px;
+}
+
+.request-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.info-item {
+  text-align: center;
+}
+
+.info-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  margin-bottom: 2px;
+}
+
+.info-value {
+  display: block;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.request-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.request-actions button {
+  flex: 1;
+  padding: 12px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .request-info {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .request-actions {
+    gap: 16px;
+  }
+}

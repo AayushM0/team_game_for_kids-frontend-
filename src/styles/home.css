@@ -1,0 +1,375 @@
+/* ===== LOCATION INPUTS ===== */
+.location-inputs {
+  width: 100%;
+}
+
+.location-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.location-item:last-child {
+  margin-bottom: 0;
+}
+
+.location-indicator {
+  position: relative;
+  margin-right: 16px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: var(--success);
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 0 0 2px white;
+}
+
+.dot.bottom {
+  background: var(--dark);
+  margin-top: 28px;
+  border-radius: 0;
+  width: 10px;
+  height: 10px;
+}
+
+.line {
+  position: absolute;
+  left: 4px;
+  top: 10px;
+  width: 2px;
+  height: 30px;
+  background: var(--gray-200);
+  z-index: 1;
+}
+
+.input-container {
+  flex: 1;
+}
+
+.subtle-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: var(--gray-100);
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.subtle-input:focus {
+  outline: none;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-color: var(--gray-200);
+}
+
+.subtle-input::placeholder {
+  color: var(--gray-500);
+  font-weight: 400;
+}
+
+/* Map container for home page */
+.map-container {
+  height: 400px;
+  background: var(--gray-100);
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Ensure Leaflet container takes full height */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+}
+
+.map-header {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 400;
+  /* Leaflet z-index is usually high */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.map-header h4 {
+  margin: 0;
+  color: var(--dark);
+  font-weight: 700;
+  font-size: 1rem;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  pointer-events: auto;
+}
+
+.location-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  pointer-events: auto;
+}
+
+.location-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--gray-400);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.location-dot.active {
+  background: var(--success);
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  border: 1px solid var(--gray-100);
+}
+
+.section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  color: var(--dark);
+}
+
+/* ===== NEARBY DRIVERS ===== */
+.nearby-drivers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.driver-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--gray-50);
+  transition: background 0.2s ease;
+}
+
+.driver-preview:hover {
+  background: var(--gray-100);
+}
+
+.driver-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.driver-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-right: 12px;
+  color: var(--primary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  font-size: 0.9rem;
+}
+
+.driver-details {
+  flex: 1;
+}
+
+.driver-name {
+  font-weight: 700;
+  margin-bottom: 2px;
+  font-size: 0.95rem;
+  color: var(--dark);
+}
+
+.driver-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+.rating-stars {
+  color: var(--warning);
+  display: flex;
+  align-items: center;
+}
+
+.driver-distance {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+  font-weight: 600;
+  background: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* ===== RECENT LOCATIONS ===== */
+.recent-locations {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.location-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 12px;
+}
+
+.location-item:hover {
+  background-color: var(--gray-50);
+}
+
+.location-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  background: var(--gray-100);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  color: var(--primary);
+}
+
+.location-details {
+  flex: 1;
+}
+
+.location-name {
+  font-weight: 600;
+  margin-bottom: 2px;
+  color: var(--dark);
+  font-size: 0.95rem;
+}
+
+.location-address {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+}
+
+/* ===== FLOATING SEARCH ===== */
+.floating-search-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 500;
+  /* Above map */
+}
+
+.search-box-floating {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.search-box-floating:active {
+  transform: scale(0.98);
+}
+
+.search-icon-wrapper {
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.square-icon {
+  width: 8px;
+  height: 8px;
+  background: var(--dark);
+  border-radius: 2px;
+}
+
+.floating-input {
+  flex: 1;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--dark);
+  outline: none;
+  background: transparent;
+  padding: 4px 0;
+}
+
+.floating-input::placeholder {
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+.search-action-icon {
+  background: var(--gray-100);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+/* ===== WEB / DESKTOP ===== */
+@media (min-width: 1024px) {
+  .home-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    height: calc(100vh - 64px);
+  }
+
+  .map-container {
+    height: 100%;
+  }
+
+  .search-box {
+    padding: 24px;
+  }
+}

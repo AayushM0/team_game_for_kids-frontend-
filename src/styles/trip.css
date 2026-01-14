@@ -1,0 +1,184 @@
+.driver-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.driver-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.driver-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--dark);
+}
+
+.driver-details {
+  flex: 1;
+}
+
+.driver-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.driver-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.rating-stars {
+  color: var(--warning);
+}
+
+.driver-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.driver-vehicle {
+  padding-top: 12px;
+  border-top: 1px solid var(--gray-100);
+}
+
+.vehicle-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.vehicle-model {
+  font-weight: 600;
+}
+
+.vehicle-plate {
+  background: var(--gray-100);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+
+.vehicle-color {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+/* ===== TRIP PROGRESS ===== */
+.trip-progress {
+  padding: 0;
+}
+
+.progress-header {
+  padding: 20px;
+  border-bottom: 1px solid var(--gray-100);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.eta {
+  background: var(--success);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.trip-route {
+  padding: 20px;
+  position: relative;
+}
+
+.route-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.route-item:last-child {
+  margin-bottom: 0;
+}
+
+.route-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.route-dot.pickup {
+  background: var(--success);
+}
+
+.route-dot.destination {
+  background: var(--danger);
+}
+
+.route-line {
+  position: absolute;
+  left: 8px;
+  top: 44px;
+  width: 2px;
+  height: 40px;
+  background: var(--gray-200);
+  z-index: 1;
+}
+
+.route-info {
+  margin-left: 16px;
+  flex: 1;
+}
+
+.route-type {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.route-address {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+/* ===== TRIP ACTIONS ===== */
+.trip-actions {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.trip-actions button {
+  flex: 1;
+  padding: 16px;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .trip-info {
+    max-width: 500px;
+    margin: 40px auto;
+  }
+  
+  .driver-avatar {
+    width: 70px;
+    height: 70px;
+  }
+}

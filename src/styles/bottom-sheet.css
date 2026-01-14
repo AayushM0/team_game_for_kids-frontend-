@@ -1,0 +1,44 @@
+/* Bottom sheet styles: mobile fixed, desktop centered modal */
+.bottom-sheet {
+  background: white;
+  border-radius: 20px 20px 0 0;
+  padding: 16px;
+  width: 100%;
+  box-shadow: var(--shadow-lg);
+}
+
+/* fixed at bottom for small screens */
+@media (max-width: 767px) {
+  .bottom-sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2000;
+    max-height: 70vh;
+    overflow-y: auto;
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+/* modal like centered card on larger screens */
+@media (min-width: 768px) {
+  .bottom-sheet {
+    position: relative;
+    margin: 24px auto;
+    width: 560px;
+    border-radius: var(--border-radius);
+  }
+}
+
+.bottom-sheet .handle {
+  width: 48px;
+  height: 5px;
+  background: var(--gray-200);
+  border-radius: 999px;
+  margin: 0 auto 12px auto;
+}
+
+.bottom-sheet .sheet-content {
+  padding-bottom: 12px;
+}

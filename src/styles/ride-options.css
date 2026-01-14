@@ -1,0 +1,231 @@
+/* Trip Details Card */
+.trip-details-card {
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.trip-route {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.route-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.route-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+.pickup-dot {
+  background-color: #4A90E2;
+  border: 2px solid #4A90E2;
+}
+
+.destination-dot {
+  background-color: #E74C3C;
+  border: 2px solid #E74C3C;
+}
+
+.route-line {
+  width: 2px;
+  height: 30px;
+  background: linear-gradient(180deg, #4A90E2 0%, #E74C3C 100%);
+  margin-left: 5px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.route-info {
+  flex: 1;
+}
+
+.route-label {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.route-address {
+  font-size: 0.95rem;
+  color: var(--dark);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.destination-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  margin-top: 2px;
+}
+
+.destination-input-wrapper:focus-within {
+  border-color: var(--primary);
+  background: white;
+}
+
+.destination-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 0.95rem;
+  color: var(--dark);
+  outline: none;
+}
+
+.destination-input::placeholder {
+  color: var(--gray-400);
+}
+
+.geocoding-spinner {
+  animation: spin 1s linear infinite;
+  font-size: 14px;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.ride-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ride-option-card {
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 16px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-left: 4px solid transparent;
+}
+
+.ride-option-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.ride-option-card:active {
+  transform: translateY(0);
+}
+
+.ride-option-card.selected {
+  border-left-color: var(--primary);
+}
+
+.ride-option-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.ride-icon {
+  font-size: 2rem;
+  margin-right: 12px;
+}
+
+.ride-info {
+  flex: 1;
+}
+
+.ride-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.ride-description {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+  margin-bottom: 4px;
+}
+
+.ride-car-type {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+}
+
+.ride-price-time {
+  text-align: right;
+  min-width: 80px;
+}
+
+.ride-price {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.ride-time {
+  font-size: 0.875rem;
+  color: var(--success);
+  font-weight: 500;
+}
+
+.ride-features {
+  display: flex;
+  gap: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--gray-100);
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.feature-icon {
+  font-size: 1.1rem;
+}
+
+.feature-text {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .ride-options-list {
+    margin-bottom: 32px;
+  }
+  
+  .ride-option-card {
+    padding: 20px;
+  }
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .ride-options-list {
+    margin-bottom: 32px;
+  }
+  
+  .ride-option-card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,163 @@
+/* ===== TRIP SUMMARY ===== */
+.trip-summary {
+  padding: 0;
+}
+
+.trip-summary h4 {
+  padding: 20px;
+  border-bottom: 1px solid var(--gray-100);
+  margin: 0;
+}
+
+.trip-details {
+  padding: 20px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.detail-label {
+  color: var(--gray-500);
+}
+
+.detail-value {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+/* ===== FARE BREAKDOWN ===== */
+.fare-breakdown {
+  padding: 0;
+}
+
+.fare-breakdown h4 {
+  padding: 20px;
+  border-bottom: 1px solid var(--gray-100);
+  margin: 0;
+}
+
+.fare-items {
+  padding: 20px;
+}
+
+.fare-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.fare-label {
+  color: var(--gray-500);
+}
+
+.fare-value {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.total-amount {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 20px;
+  margin-top: 12px;
+  border-top: 1px solid var(--gray-100);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.total-label {
+  color: var(--dark);
+}
+
+.total-value {
+  color: var(--dark);
+}
+
+/* ===== PAYMENT METHOD ===== */
+.payment-method {
+  padding: 0;
+}
+
+.payment-method h4 {
+  padding: 20px;
+  border-bottom: 1px solid var(--gray-100);
+  margin: 0;
+}
+
+.payment-options {
+  padding: 20px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border: 2px solid var(--gray-100);
+  border-radius: var(--border-radius);
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.payment-option:last-child {
+  margin-bottom: 0;
+}
+
+.payment-option:hover {
+  border-color: var(--primary);
+}
+
+.payment-option.active {
+  border-color: var(--primary);
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+.payment-icon {
+  font-size: 1.5rem;
+  margin-right: 12px;
+}
+
+.payment-details {
+  flex: 1;
+}
+
+.payment-name {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.payment-info {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.payment-check {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary);
+  display: none;
+}
+
+.payment-option.active .payment-check {
+  display: block;
+}
+
+/* Pay button */
+.app > button {
+  margin: 20px;
+  width: calc(100% - 40px);
+  padding: 16px;
+  font-size: 1.1rem;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .app > button {
+    width: calc(100% - 40px);
+    margin: 20px auto;
+    max-width: 400px;
+  }
+}
